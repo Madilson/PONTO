@@ -1,0 +1,5 @@
+{
+  "name": "Cronos - Sistema de Ponto Eletrônico",
+  "description": "Um sistema corporativo completo para registro de ponto, controle de banco de horas e gestão de colaboradores com perfis de administrador e funcionário.",
+  "requestFramePermissions": []
+}
